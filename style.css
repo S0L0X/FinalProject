@@ -1,0 +1,239 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+body {
+  overflow-x: hidden;
+  background-color: #0a0a0a;
+  color: #fff;
+  scroll-behavior: smooth;
+}
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 5%;
+  background-color: rgba(0, 0, 0, 0.9);
+  position: fixed;
+  width: 100%;
+  z-index: 100;
+}
+header h2 a {
+  text-decoration: none;
+  color: #ffe548;
+  font-weight: 900;
+  font-size: 1.75rem;
+}
+.nav_toggle {
+  display: none;
+  font-size: 2rem;
+  cursor: pointer;
+  color: #fff;
+}
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 2rem;
+}
+.navbar ul li a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s;
+}
+.navbar ul li a:hover {
+  color: #ffe548;
+}
+.one {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+    url("https://images.pexels.com/photos/3183198/pexels-photo-3183198.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=750&w=1260")
+      center/cover no-repeat;
+  padding: 0 2rem;
+}
+.hero-text h1 {
+  font-size: 3rem;
+  line-height: 1.2;
+  margin-bottom: 1rem;
+}
+.yellowText {
+  color: #ffe548;
+}
+.hero-text p {
+  font-size: 1.25rem;
+  margin-bottom: 2rem;
+  max-width: 600px;
+}
+.circle_button {
+  background-color: #ffe548;
+  color: #000;
+  padding: 1rem 2rem;
+  border: none;
+  border-radius: 50px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.circle_button:hover {
+  background-color: #fff;
+}
+.page {
+  padding: 8rem 5% 5rem;
+}
+.page h2 {
+  font-size: 2.5rem;
+  margin-bottom: 2rem;
+  color: #ffe548;
+}
+.page p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  max-width: 800px;
+}
+.about-images {
+  display: flex;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+.about-images img {
+  width: 100%;
+  max-width: 300px;
+  border-radius: 10px;
+  transition: transform 0.3s;
+}
+.about-images img:hover {
+  transform: scale(1.05);
+}
+#latestProjects {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+}
+.grid-item img {
+  width: 100%;
+  border-radius: 10px;
+  transition: transform 0.3s, filter 0.3s;
+  filter: grayscale(100%);
+}
+.grid-item img:hover {
+  transform: scale(1.05);
+  filter: grayscale(0%);
+}
+.services-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+.service-card {
+  background-color: #1a1a1a;
+  padding: 2rem;
+  border-radius: 10px;
+  flex: 1 1 200px;
+  transition: transform 0.3s, background-color 0.3s;
+}
+.service-card:hover {
+  transform: translateY(-10px);
+  background-color: #222;
+}
+.team-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+.team-member {
+  text-align: center;
+  flex: 1 1 200px;
+}
+.team-member img {
+  width: 100%;
+  max-width: 200px;
+  border-radius: 50%;
+  margin-bottom: 1rem;
+  transition: transform 0.3s;
+}
+.team-member img:hover {
+  transform: scale(1.1);
+}
+.testimonials-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+.testimonial {
+  background-color: #111;
+  padding: 1.5rem;
+  border-radius: 10px;
+  flex: 1 1 250px;
+  font-style: italic;
+}
+#contact p {
+  margin: 0.5rem 0;
+}
+footer {
+  background-color: #111;
+  padding: 2rem 5%;
+  text-align: center;
+  color: #fff;
+}
+footer p {
+  color: #ffe548;
+}
+
+@media (max-width: 768px) {
+  .nav_toggle {
+    display: block;
+  }
+
+  .navbar ul {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 60%;
+    height: 100vh;
+    flex-direction: column;
+    padding-top: 5rem;
+    background-color: rgba(0, 0, 0, 0.95);
+    gap: 2rem;
+    transition: right 0.3s;
+  }
+
+  .navbar ul.active {
+    right: 0;
+  }
+}
+
+@media (max-width: 900px) {
+  .about-images,
+  .team-container,
+  .services-container,
+  .testimonials-container {
+    justify-content: center;
+  }
+
+  .about-images img,
+  .grid-item img,
+  .team-member img {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-text h1 {
+    font-size: 2rem;
+  }
+
+  .hero-text p {
+    font-size: 1rem;
+  }
+
+  .circle_button {
+    padding: 0.8rem 1.5rem;
+  }
+}
